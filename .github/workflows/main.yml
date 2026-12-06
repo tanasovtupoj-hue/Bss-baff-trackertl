@@ -36,7 +36,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir extracted
-          unzip -q BSSBuffTracker_Android_Project.zip -d extracted
+          unzip -q BSSBuffTracker_FIXED-1.zip -d extracted
           PROJECT_DIR=$(dirname "$(find extracted -name settings.gradle.kts -print -quit)")
           echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
           test -f "$PROJECT_DIR/settings.gradle.kts"
